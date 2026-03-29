@@ -1,13 +1,9 @@
-# wavelet-transform
+# wavelet-tool
 
-Haar Wavelet Transform. Zero-dependency, single-file Python CLI.
+Haar wavelet transform. Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
 python3 wavelet.py --help
 ```
-
-## License
-
-MIT
